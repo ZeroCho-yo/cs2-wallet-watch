@@ -1,7 +1,7 @@
 {
  "market": {
   "buff_reference": {
-   "current": 0.7937166725915392,
+   "current": 0.7826283739302171,
    "members": [
     "Clutch Case",
     "Fracture Case",
@@ -37,20 +37,20 @@
      "best": null,
      "reference_days": 2,
      "ties": 0,
-     "saving": 0.013971013099999999
+     "saving": 0.02505931175
     },
     {
      "label": "本季",
      "start": "2026-10-01",
      "days": 67,
      "valid": 67,
-     "percent": 29.850746268656717,
-     "wins": 20,
+     "percent": 50.74626865671642,
+     "wins": 34,
      "reason": "",
      "best": null,
      "reference_days": 56,
-     "ties": 1,
-     "saving": -0.0108551743
+     "ties": 2,
+     "saving": 0.0002331243
     },
     {
      "label": "本年",
@@ -58,21 +58,21 @@
      "days": 340,
      "valid": 274,
      "percent": null,
-     "wins": 21,
+     "wins": 38,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 123,
-     "ties": 1,
-     "saving": -0.04634486905
+     "ties": 2,
+     "saving": -0.03377460325
     }
    ],
    "at": "2026-12-07T01:45:10+00:00",
    "archive_days": 140,
-   "overlap": 10,
-   "median_gap": 0.0226296174101156
+   "overlap": 11,
+   "median_gap": 0.019460851246618338
   },
   "buff_timing": {
-   "current": 0.7937166725915392,
+   "current": 0.7826283739302171,
    "members": [
     "Clutch Case",
     "Fracture Case",
@@ -108,7 +108,7 @@
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.0180306196
+     "saving": 0.02911891825
     },
     {
      "label": "本季",
@@ -116,12 +116,12 @@
      "days": 67,
      "valid": 11,
      "percent": null,
-     "wins": 9,
+     "wins": 10,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.0179150443
+     "saving": 0.029003343
     },
     {
      "label": "本年",
@@ -129,12 +129,12 @@
      "days": 340,
      "valid": 151,
      "percent": null,
-     "wins": 10,
+     "wins": 11,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": -0.0547567688
+     "saving": -0.0447443454
     }
    ],
    "at": "2026-12-07T01:45:10+00:00",
@@ -396,7 +396,8 @@
     "volume": 4703
    }
   ],
-  "enabled": true
+  "enabled": true,
+  "buff_error": ""
  },
- "checked_at": "2026-12-07T02:53:50.628319+00:00"
+ "checked_at": "2026-12-07T02:56:16.414928+00:00"
 }
