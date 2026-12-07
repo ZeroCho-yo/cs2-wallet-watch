@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steam 挂刀行情站 · 武器箱观察</title><link rel="stylesheet" href="./ui.css"></head>
+<body>
+<main>
+  <header><a class="brand" href="./">余量</a><span class="session">武器箱挂刀行情</span></header>
+  <section class="panel timing-summary" aria-labelledby="timing-title">
+    <div class="timing-heading"><h2 id="timing-title">当前挂刀指数</h2><strong id="timing-index">—</strong><span id="timing-verdict" role="status">读取中</span></div>
+    <div id="timing-periods"></div><p id="sync-time"></p>
+    <details><summary>怎么算的？</summary>
+    <label class="timing-setting">报价口径 <select id="timing-source" aria-label="挂刀指数报价口径"><option value="buff">BUFF 买入 / Steam 挂售（含日级参考）</option><option value="buff-strict">BUFF 买入 / Steam 挂售（仅严格配时）</option></select></label>
+    <p id="timing-cost"></p>
+    <p>星越多，今天倒余额越划算。只比已记录的日子。同价不算更便宜，每满 20% 亮一颗星。</p>
+    <p id="timing-context"></p></details>
+  </section>
+  <section class="panel" id="case-quotes">
+    <div class="panel-head"><div><h2>武器箱挂刀比价</h2><p id="public-case-status">正在读取双边报价</p></div>
+      <div class="table-controls"><label for="case-source">买入平台</label><select id="case-source"><option value="buff">BUFF</option><option value="csfloat">CSFloat</option></select>
+      <label for="case-order">排序</label><select id="case-order"><option value="ask">挂售折数最低</option><option value="bid">求购折数最低</option><option value="volume">日成交量最高</option></select></div></div>
+    <div class="table-scroll"><table><thead><tr><th>武器箱 / 市场</th><th>买入底价</th><th>Steam 挂售折数<br><small>最低挂价 → 预计到账</small></th><th>卖给求购折数<br><small>最高求购 → 预计到账</small></th><th>Steam 日成交量</th><th>报价时间</th></tr></thead><tbody id="public-cases"></tbody></table></div>
+    <p class="collection-status">按美元钱包估算，Steam 与游戏手续费分别计入，低价箱按美分取整。折数取本次采集时的报价。盘口超过 15 分钟或买价超过 12 小时暂停计算。实际到账取决于可出售时的价格。</p>
+  </section>
+</main><script src="./market.js"></script><script src="./hosted.js"></script></body></html>

@@ -1,0 +1,21 @@
+{
+  "cash": {
+    "author": "cs2.sh",
+    "license": "CC BY 4.0",
+    "url": "https://www.kaggle.com/datasets/idomanteu/cs2-historical-item-prices-buff-csfloat-youpin",
+    "file": "cs2_listing_prices_hourly.parquet",
+    "subset": "Nine base cases, BUFF and CSFloat hourly closes, USD, timestamps UTC."
+  },
+  "steam_asks": {
+    "author": "ByMykel",
+    "url": "https://github.com/ByMykel/counter-strike-price-tracker",
+    "path": "static/latest.json",
+    "method": "Changed lowest Steam asks at consecutive USD checkpoints. Per-quote checkpoint commits are in 2026-spring-matched-asks.csv. Checkpoint timestamps approximate the time of collection."
+  },
+  "pairing": "Choose one CSFloat hourly bucket per Shanghai day to minimize the maximum and then total gap to the nearest changed Steam checkpoint per case. Store the median CSFloat closing timestamp as the daily anchor. Individual timestamps are preserved in the matched CSV. Historic volumes are left null.",
+  "steam_sale_reference": {
+    "author": "Asalio123",
+    "url": "https://github.com/Asalio123/cs2-skins-daily-dataset",
+    "method": "UTC daily Steam median sales and volume, paired with median hourly cash asks. Separate reference series only."
+  }
+}

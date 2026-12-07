@@ -1,0 +1,218 @@
+[
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Revolution Case",
+    "ask": 0.48
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Recoil Case",
+    "ask": 0.51
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Dreams & Nightmares Case",
+    "ask": 2.15
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Fracture Case",
+    "ask": 0.82
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Snakebite Case",
+    "ask": 0.88
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Clutch Case",
+    "ask": 1.05
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Prisma Case",
+    "ask": 2.04
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Prisma 2 Case",
+    "ask": 2.03
+  },
+  {
+    "stamp": "2026-03-23T01:34:34.033Z",
+    "sha": "e21d48183c5bfe8cd160ae844a53640b57d220a3",
+    "name": "Gallery Case",
+    "ask": 1.41
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Revolution Case",
+    "ask": 0.52
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Recoil Case",
+    "ask": 0.52
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Dreams & Nightmares Case",
+    "ask": 2.27
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Fracture Case",
+    "ask": 0.85
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Snakebite Case",
+    "ask": 0.89
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Clutch Case",
+    "ask": 1.12
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Prisma Case",
+    "ask": 2.26
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Prisma 2 Case",
+    "ask": 2.24
+  },
+  {
+    "stamp": "2026-03-30T01:35:45.131Z",
+    "sha": "7eb4b42883e95b73cddae05af66b8871421adb74",
+    "name": "Gallery Case",
+    "ask": 1.43
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Revolution Case",
+    "ask": 0.54
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Recoil Case",
+    "ask": 0.62
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Dreams & Nightmares Case",
+    "ask": 2.32
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Fracture Case",
+    "ask": 0.97
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Snakebite Case",
+    "ask": 0.99
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Clutch Case",
+    "ask": 1.2
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Prisma Case",
+    "ask": 2.47
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Prisma 2 Case",
+    "ask": 2.59
+  },
+  {
+    "stamp": "2026-04-06T01:35:57.082Z",
+    "sha": "8dd528a6bce43a82aa1fe17a6c9722308080555f",
+    "name": "Gallery Case",
+    "ask": 1.67
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Revolution Case",
+    "ask": 0.58
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Recoil Case",
+    "ask": 0.7
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Dreams & Nightmares Case",
+    "ask": 2.41
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Fracture Case",
+    "ask": 1.03
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Snakebite Case",
+    "ask": 1.01
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Clutch Case",
+    "ask": 1.31
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Prisma Case",
+    "ask": 2.53
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Prisma 2 Case",
+    "ask": 2.54
+  },
+  {
+    "stamp": "2026-04-13T01:38:07.854Z",
+    "sha": "fb67a92e82e9804c9aebd29722e748e9351778df",
+    "name": "Gallery Case",
+    "ask": 1.63
+  }
+]
