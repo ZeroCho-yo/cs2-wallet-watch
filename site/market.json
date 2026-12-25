@@ -1,7 +1,7 @@
 {
  "market": {
   "buff_reference": {
-   "current": 0.7916316526610644,
+   "current": 0.821355098389982,
    "members": [
     "Clutch Case",
     "Fracture Case",
@@ -18,39 +18,39 @@
      "start": "2026-12-21",
      "days": 4,
      "valid": 4,
-     "percent": 100.0,
-     "wins": 4,
+     "percent": 0.0,
+     "wins": 0,
      "reason": "",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.0037542981999999997
+     "saving": -0.025969147550000002
     },
     {
      "label": "本月",
      "start": "2026-12-01",
      "days": 24,
      "valid": 24,
-     "percent": 95.83333333333333,
-     "wins": 23,
+     "percent": 25.0,
+     "wins": 6,
      "reason": "",
      "best": null,
      "reference_days": 3,
      "ties": 0,
-     "saving": 0.0158400027
+     "saving": -0.01388344305
     },
     {
      "label": "本季",
      "start": "2026-10-01",
      "days": 85,
      "valid": 85,
-     "percent": 47.05882352941177,
-     "wins": 40,
+     "percent": 10.588235294117647,
+     "wins": 9,
      "reason": "",
      "best": null,
      "reference_days": 57,
      "ties": 0,
-     "saving": -0.0028981
+     "saving": -0.0279340458
     },
     {
      "label": "本年",
@@ -58,21 +58,21 @@
      "days": 358,
      "valid": 292,
      "percent": null,
-     "wins": 40,
+     "wins": 9,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 124,
      "ties": 0,
-     "saving": -0.043485034699999994
+     "saving": -0.06297772345
     }
    ],
-   "at": "2026-12-25T02:28:59+00:00",
+   "at": "2026-12-25T08:28:58+00:00",
    "archive_days": 140,
    "overlap": 28,
    "median_gap": 0.010963129174993536
   },
   "buff_timing": {
-   "current": 0.7916316526610644,
+   "current": 0.821355098389982,
    "members": [
     "Clutch Case",
     "Fracture Case",
@@ -89,13 +89,13 @@
      "start": "2026-12-21",
      "days": 4,
      "valid": 4,
-     "percent": 100.0,
-     "wins": 4,
+     "percent": 0.0,
+     "wins": 0,
      "reason": "",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.0037542981999999997
+     "saving": -0.025969147550000002
     },
     {
      "label": "本月",
@@ -103,12 +103,12 @@
      "days": 24,
      "valid": 21,
      "percent": null,
-     "wins": 20,
+     "wins": 5,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.0188879186
+     "saving": -0.0108355271
     },
     {
      "label": "本季",
@@ -116,12 +116,12 @@
      "days": 85,
      "valid": 28,
      "percent": null,
-     "wins": 25,
+     "wins": 8,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.018910391050000003
+     "saving": -0.010813054700000001
     },
     {
      "label": "本年",
@@ -129,15 +129,15 @@
      "days": 358,
      "valid": 168,
      "percent": null,
-     "wins": 25,
+     "wins": 8,
      "reason": "同期有效历史覆盖不足 90%",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": -0.05166007525
+     "saving": -0.0849605863
     }
    ],
-   "at": "2026-12-25T02:28:59+00:00",
+   "at": "2026-12-25T08:28:58+00:00",
    "archive_days": 140,
    "overlap": 0,
    "median_gap": null
@@ -147,247 +147,247 @@
     "name": "Revolution Case",
     "buff_id": 921379,
     "buff": {
-     "cents": 11,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 12,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
      "cents": 13,
-     "at": "2026-12-25T05:57:54+00:00"
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
      "ask": 18,
      "bid": null,
-     "volume": 77110,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 92268,
+     "at": "2026-12-25T13:54:30+00:00"
     }
    },
    {
     "name": "Recoil Case",
     "buff_id": 900464,
     "buff": {
-     "cents": 18,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 19,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 19,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 20,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
      "ask": 26,
      "bid": null,
-     "volume": 17194,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 16634,
+     "at": "2026-12-25T13:54:30+00:00"
     }
    },
    {
     "name": "Dreams & Nightmares Case",
     "buff_id": 886606,
     "buff": {
-     "cents": 74,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 82,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 78,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 81,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 103,
+     "ask": 98,
      "bid": null,
-     "volume": 137634,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 139345,
+     "at": "2026-12-25T13:54:30+00:00"
     }
    },
    {
     "name": "Fracture Case",
     "buff_id": 781534,
     "buff": {
-     "cents": 29,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 30,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 29,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 33,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 42,
+     "ask": 43,
      "bid": null,
-     "volume": 20036,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 21157,
+     "at": "2026-12-25T13:54:30+00:00"
     }
    },
    {
     "name": "Snakebite Case",
     "buff_id": 857515,
     "buff": {
-     "cents": 28,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 27,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 31,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 30,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
      "ask": 39,
      "bid": null,
-     "volume": 7986,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 7980,
+     "at": "2026-12-25T13:54:30+00:00"
     }
    },
    {
     "name": "Clutch Case",
     "buff_id": 45237,
     "buff": {
-     "cents": 35,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 36,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 35,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 36,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 51,
+     "ask": 47,
      "bid": null,
-     "volume": 4979,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 4563,
+     "at": "2026-12-25T13:54:30+00:00"
     }
    },
    {
     "name": "Prisma Case",
     "buff_id": 769121,
     "buff": {
-     "cents": 89,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 93,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 89,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 88,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 130,
+     "ask": 124,
      "bid": null,
-     "volume": 7028,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 6321,
+     "at": "2026-12-25T13:54:45+00:00"
     }
    },
    {
     "name": "Prisma 2 Case",
     "buff_id": 779175,
     "buff": {
-     "cents": 87,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 89,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 85,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 88,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 127,
+     "ask": 129,
      "bid": null,
-     "volume": 8543,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 8747,
+     "at": "2026-12-25T13:54:45+00:00"
     }
    },
    {
     "name": "Gallery Case",
     "buff_id": 967941,
     "buff": {
-     "cents": 51,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 57,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
      "cents": 50,
-     "at": "2026-12-25T05:57:54+00:00"
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 70,
+     "ask": 72,
      "bid": null,
-     "volume": 5362,
-     "at": "2026-12-25T06:09:30+00:00"
+     "volume": 5617,
+     "at": "2026-12-25T13:54:45+00:00"
     }
    },
    {
     "name": "Fever Case",
     "buff_id": 1115500,
     "buff": {
-     "cents": 51,
-     "at": "2026-12-25T02:28:59+00:00"
+     "cents": 52,
+     "at": "2026-12-25T08:28:58+00:00"
     },
     "csfloat": {
-     "cents": 52,
-     "at": "2026-12-25T05:57:54+00:00"
+     "cents": 53,
+     "at": "2026-12-25T13:42:37+00:00"
     },
     "steam": {
-     "ask": 72,
+     "ask": 73,
      "bid": null,
-     "volume": 34236,
-     "at": "2026-12-25T06:09:45+00:00"
+     "volume": 39555,
+     "at": "2026-12-25T13:54:45+00:00"
     }
    }
   ],
   "cases": [
    {
     "name": "Clutch Case",
-    "volume": 4979,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 4563,
+    "at": "2026-12-25T13:54:30+00:00",
     "cents": null
    },
    {
     "name": "Dreams & Nightmares Case",
-    "volume": 137634,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 139345,
+    "at": "2026-12-25T13:54:30+00:00",
     "cents": null
    },
    {
     "name": "Fever Case",
-    "volume": 34236,
-    "at": "2026-12-25T06:09:45+00:00",
+    "volume": 39555,
+    "at": "2026-12-25T13:54:45+00:00",
     "cents": null
    },
    {
     "name": "Fracture Case",
-    "volume": 20036,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 21157,
+    "at": "2026-12-25T13:54:30+00:00",
     "cents": null
    },
    {
     "name": "Gallery Case",
-    "volume": 5362,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 5617,
+    "at": "2026-12-25T13:54:45+00:00",
     "cents": null
    },
    {
     "name": "Prisma 2 Case",
-    "volume": 8543,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 8747,
+    "at": "2026-12-25T13:54:45+00:00",
     "cents": null
    },
    {
     "name": "Prisma Case",
-    "volume": 7028,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 6321,
+    "at": "2026-12-25T13:54:45+00:00",
     "cents": null
    },
    {
     "name": "Recoil Case",
-    "volume": 17194,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 16634,
+    "at": "2026-12-25T13:54:30+00:00",
     "cents": null
    },
    {
     "name": "Revolution Case",
-    "volume": 77110,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 92268,
+    "at": "2026-12-25T13:54:30+00:00",
     "cents": null
    },
    {
     "name": "Snakebite Case",
-    "volume": 7986,
-    "at": "2026-12-25T06:09:30+00:00",
+    "volume": 7980,
+    "at": "2026-12-25T13:54:30+00:00",
     "cents": null
    }
   ],
   "enabled": true,
   "buff_error": ""
  },
- "checked_at": "2026-12-25T06:09:47.574994+00:00"
+ "checked_at": "2026-12-25T13:54:48.294535+00:00"
 }
