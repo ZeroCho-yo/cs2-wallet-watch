@@ -1,26 +1,17 @@
 {
  "market": {
   "buff_reference": {
-   "current": 0.7771978021978021,
-   "members": [
-    "Clutch Case",
-    "Fracture Case",
-    "Gallery Case",
-    "Prisma 2 Case",
-    "Prisma Case",
-    "Recoil Case",
-    "Revolution Case",
-    "Snakebite Case"
-   ],
+   "current": null,
+   "members": [],
    "periods": [
     {
      "label": "本周",
      "start": "2026-12-28",
-     "days": 0,
+     "days": 1,
      "valid": 0,
      "percent": null,
      "wins": null,
-     "reason": "本期首日，尚无已结束的比较日",
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
      "best": null,
      "reference_days": 0,
      "ties": 0,
@@ -29,118 +20,253 @@
     {
      "label": "本月",
      "start": "2026-12-01",
-     "days": 27,
-     "valid": 27,
-     "percent": 100.0,
-     "wins": 27,
-     "reason": "",
-     "best": null,
-     "reference_days": 3,
-     "ties": 0,
-     "saving": 0.0333667139
-    },
-    {
-     "label": "本季",
-     "start": "2026-10-01",
-     "days": 88,
-     "valid": 88,
-     "percent": 68.18181818181819,
-     "wins": 60,
-     "reason": "",
-     "best": null,
-     "reference_days": 57,
-     "ties": 0,
-     "saving": 0.0139420533
-    },
-    {
-     "label": "本年",
-     "start": "2026-01-01",
-     "days": 361,
-     "valid": 295,
-     "percent": null,
-     "wins": 66,
-     "reason": "同期有效历史覆盖不足 90%",
-     "best": null,
-     "reference_days": 124,
-     "ties": 0,
-     "saving": -0.0285610746
-    }
-   ],
-   "at": "2026-12-28T02:29:01+00:00",
-   "archive_days": 140,
-   "overlap": 30,
-   "median_gap": 0.013772701272701249
-  },
-  "buff_timing": {
-   "current": 0.7771978021978021,
-   "members": [
-    "Clutch Case",
-    "Fracture Case",
-    "Gallery Case",
-    "Prisma 2 Case",
-    "Prisma Case",
-    "Recoil Case",
-    "Revolution Case",
-    "Snakebite Case"
-   ],
-   "periods": [
-    {
-     "label": "本周",
-     "start": "2026-12-28",
-     "days": 0,
+     "days": 28,
      "valid": 0,
      "percent": null,
      "wins": null,
-     "reason": "本期首日，尚无已结束的比较日",
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
      "best": null,
      "reference_days": 0,
      "ties": 0,
      "saving": null
     },
     {
-     "label": "本月",
-     "start": "2026-12-01",
-     "days": 27,
-     "valid": 24,
-     "percent": null,
-     "wins": 24,
-     "reason": "同期有效历史覆盖不足 90%",
-     "best": null,
-     "reference_days": 0,
-     "ties": 0,
-     "saving": 0.03358625605
-    },
-    {
      "label": "本季",
      "start": "2026-10-01",
-     "days": 88,
-     "valid": 31,
+     "days": 89,
+     "valid": 0,
      "percent": null,
-     "wins": 30,
-     "reason": "同期有效历史覆盖不足 90%",
+     "wins": null,
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": 0.0338057982
+     "saving": null
     },
     {
      "label": "本年",
      "start": "2026-01-01",
-     "days": 361,
-     "valid": 171,
+     "days": 362,
+     "valid": 0,
      "percent": null,
-     "wins": 32,
-     "reason": "同期有效历史覆盖不足 90%",
+     "wins": null,
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
      "best": null,
      "reference_days": 0,
      "ties": 0,
-     "saving": -0.0401637986
+     "saving": null
     }
    ],
-   "at": "2026-12-28T02:29:01+00:00",
+   "at": null,
    "archive_days": 140,
    "overlap": 0,
-   "median_gap": null
+   "median_gap": null,
+   "last_complete": {
+    "current": 0.7771978021978021,
+    "members": [
+     "Clutch Case",
+     "Fracture Case",
+     "Gallery Case",
+     "Prisma 2 Case",
+     "Prisma Case",
+     "Recoil Case",
+     "Revolution Case",
+     "Snakebite Case"
+    ],
+    "periods": [
+     {
+      "label": "本周",
+      "start": "2026-12-28",
+      "days": 0,
+      "valid": 0,
+      "percent": null,
+      "wins": null,
+      "reason": "本期首日，尚无已结束的比较日",
+      "best": null,
+      "reference_days": 0,
+      "ties": 0,
+      "saving": null
+     },
+     {
+      "label": "本月",
+      "start": "2026-12-01",
+      "days": 27,
+      "valid": 27,
+      "percent": 100.0,
+      "wins": 27,
+      "reason": "",
+      "best": null,
+      "reference_days": 3,
+      "ties": 0,
+      "saving": 0.0333667139
+     },
+     {
+      "label": "本季",
+      "start": "2026-10-01",
+      "days": 88,
+      "valid": 88,
+      "percent": 68.18181818181819,
+      "wins": 60,
+      "reason": "",
+      "best": null,
+      "reference_days": 57,
+      "ties": 0,
+      "saving": 0.0139420533
+     },
+     {
+      "label": "本年",
+      "start": "2026-01-01",
+      "days": 361,
+      "valid": 295,
+      "percent": null,
+      "wins": 66,
+      "reason": "同期有效历史覆盖不足 90%",
+      "best": null,
+      "reference_days": 124,
+      "ties": 0,
+      "saving": -0.0285610746
+     }
+    ],
+    "at": "2026-12-28T02:29:01+00:00",
+    "archive_days": 140,
+    "overlap": 31,
+    "median_gap": 0.011055984555984555,
+    "as_of": "2026-12-28"
+   }
+  },
+  "buff_timing": {
+   "current": null,
+   "members": [],
+   "periods": [
+    {
+     "label": "本周",
+     "start": "2026-12-28",
+     "days": 1,
+     "valid": 0,
+     "percent": null,
+     "wins": null,
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
+     "best": null,
+     "reference_days": 0,
+     "ties": 0,
+     "saving": null
+    },
+    {
+     "label": "本月",
+     "start": "2026-12-01",
+     "days": 28,
+     "valid": 0,
+     "percent": null,
+     "wins": null,
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
+     "best": null,
+     "reference_days": 0,
+     "ties": 0,
+     "saving": null
+    },
+    {
+     "label": "本季",
+     "start": "2026-10-01",
+     "days": 89,
+     "valid": 0,
+     "percent": null,
+     "wins": null,
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
+     "best": null,
+     "reference_days": 0,
+     "ties": 0,
+     "saving": null
+    },
+    {
+     "label": "本年",
+     "start": "2026-01-01",
+     "days": 362,
+     "valid": 0,
+     "percent": null,
+     "wins": null,
+     "reason": "等待今日至少两种高成交箱的 BUFF 和 Steam 挂单",
+     "best": null,
+     "reference_days": 0,
+     "ties": 0,
+     "saving": null
+    }
+   ],
+   "at": null,
+   "archive_days": 140,
+   "overlap": 0,
+   "median_gap": null,
+   "last_complete": {
+    "current": 0.7771978021978021,
+    "members": [
+     "Clutch Case",
+     "Fracture Case",
+     "Gallery Case",
+     "Prisma 2 Case",
+     "Prisma Case",
+     "Recoil Case",
+     "Revolution Case",
+     "Snakebite Case"
+    ],
+    "periods": [
+     {
+      "label": "本周",
+      "start": "2026-12-28",
+      "days": 0,
+      "valid": 0,
+      "percent": null,
+      "wins": null,
+      "reason": "本期首日，尚无已结束的比较日",
+      "best": null,
+      "reference_days": 0,
+      "ties": 0,
+      "saving": null
+     },
+     {
+      "label": "本月",
+      "start": "2026-12-01",
+      "days": 27,
+      "valid": 24,
+      "percent": null,
+      "wins": 24,
+      "reason": "同期有效历史覆盖不足 90%",
+      "best": null,
+      "reference_days": 0,
+      "ties": 0,
+      "saving": 0.03358625605
+     },
+     {
+      "label": "本季",
+      "start": "2026-10-01",
+      "days": 88,
+      "valid": 31,
+      "percent": null,
+      "wins": 30,
+      "reason": "同期有效历史覆盖不足 90%",
+      "best": null,
+      "reference_days": 0,
+      "ties": 0,
+      "saving": 0.0338057982
+     },
+     {
+      "label": "本年",
+      "start": "2026-01-01",
+      "days": 361,
+      "valid": 171,
+      "percent": null,
+      "wins": 32,
+      "reason": "同期有效历史覆盖不足 90%",
+      "best": null,
+      "reference_days": 0,
+      "ties": 0,
+      "saving": -0.0401637986
+     }
+    ],
+    "at": "2026-12-28T02:29:01+00:00",
+    "archive_days": 140,
+    "overlap": 0,
+    "median_gap": null,
+    "as_of": "2026-12-28"
+   }
   },
   "case_live": [
    {
@@ -148,17 +274,17 @@
     "buff_id": 921379,
     "buff": {
      "cents": 12,
-     "at": "2026-12-28T02:29:01+00:00"
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 15,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 14,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
-     "ask": 18,
+     "ask": 19,
      "bid": null,
-     "volume": 83950,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 90401,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
@@ -166,17 +292,17 @@
     "buff_id": 900464,
     "buff": {
      "cents": 19,
-     "at": "2026-12-28T02:29:01+00:00"
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 21,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 22,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
-     "ask": 28,
+     "ask": 27,
      "bid": null,
-     "volume": 16162,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 14480,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
@@ -184,17 +310,17 @@
     "buff_id": 886606,
     "buff": {
      "cents": 75,
-     "at": "2026-12-28T02:29:01+00:00"
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
      "cents": 73,
-     "at": "2026-12-28T06:42:04+00:00"
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
-     "ask": 104,
+     "ask": 101,
      "bid": null,
-     "volume": 104921,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 95793,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
@@ -202,17 +328,17 @@
     "buff_id": 781534,
     "buff": {
      "cents": 33,
-     "at": "2026-12-28T02:29:01+00:00"
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 34,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 36,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
      "ask": 50,
      "bid": null,
-     "volume": 16994,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 15630,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
@@ -220,89 +346,89 @@
     "buff_id": 857515,
     "buff": {
      "cents": 30,
-     "at": "2026-12-28T02:29:01+00:00"
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 33,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 32,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
      "ask": 46,
      "bid": null,
-     "volume": 6241,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 6025,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
     "name": "Clutch Case",
     "buff_id": 45237,
     "buff": {
-     "cents": 35,
-     "at": "2026-12-28T02:29:01+00:00"
+     "cents": 34,
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 38,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 37,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
-     "ask": 52,
+     "ask": 50,
      "bid": null,
-     "volume": 4638,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 4439,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
     "name": "Prisma Case",
     "buff_id": 769121,
     "buff": {
-     "cents": 99,
-     "at": "2026-12-28T02:29:01+00:00"
+     "cents": 92,
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
      "cents": 94,
-     "at": "2026-12-28T06:42:04+00:00"
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
      "ask": 138,
      "bid": null,
-     "volume": 6054,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 5459,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
     "name": "Prisma 2 Case",
     "buff_id": 779175,
     "buff": {
-     "cents": 98,
-     "at": "2026-12-28T02:29:01+00:00"
+     "cents": 97,
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 94,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 95,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
-     "ask": 119,
+     "ask": 133,
      "bid": null,
-     "volume": 6047,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 5810,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
     "name": "Gallery Case",
     "buff_id": 967941,
     "buff": {
-     "cents": 57,
-     "at": "2026-12-28T02:29:01+00:00"
+     "cents": 55,
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 56,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 55,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
      "ask": 81,
      "bid": null,
-     "volume": 3705,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 4266,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    },
    {
@@ -310,84 +436,84 @@
     "buff_id": 1115500,
     "buff": {
      "cents": 53,
-     "at": "2026-12-28T02:29:01+00:00"
+     "at": "2026-12-28T14:29:01+00:00"
     },
     "csfloat": {
-     "cents": 54,
-     "at": "2026-12-28T06:42:04+00:00"
+     "cents": 53,
+     "at": "2026-12-28T19:01:58+00:00"
     },
     "steam": {
-     "ask": 77,
+     "ask": 76,
      "bid": null,
-     "volume": 33852,
-     "at": "2026-12-28T06:44:45+00:00"
+     "volume": 36422,
+     "at": "2026-12-28T19:07:30+00:00"
     }
    }
   ],
   "cases": [
    {
     "name": "Clutch Case",
-    "volume": 4638,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 4439,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Dreams & Nightmares Case",
-    "volume": 104921,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 95793,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Fever Case",
-    "volume": 33852,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 36422,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Fracture Case",
-    "volume": 16994,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 15630,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Gallery Case",
-    "volume": 3705,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 4266,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Prisma 2 Case",
-    "volume": 6047,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 5810,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Prisma Case",
-    "volume": 6054,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 5459,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Recoil Case",
-    "volume": 16162,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 14480,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Revolution Case",
-    "volume": 83950,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 90401,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    },
    {
     "name": "Snakebite Case",
-    "volume": 6241,
-    "at": "2026-12-28T06:44:45+00:00",
+    "volume": 6025,
+    "at": "2026-12-28T19:07:30+00:00",
     "cents": null
    }
   ],
   "enabled": true,
-  "buff_error": ""
+  "buff_error": "本轮双边报价未齐，保留已有记录"
  },
- "checked_at": "2026-12-28T06:44:58.736826+00:00"
+ "checked_at": "2026-12-28T19:07:47.812399+00:00"
 }
